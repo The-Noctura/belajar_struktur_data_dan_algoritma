@@ -10,3 +10,7 @@
 6. Sort (Pengurutan)
 7. Search (Pencarian)
 8. Miscellaneous Algorithms and Problem Solving (Algoritma Lainnya dan Pemecahan Masalah)
+
+# Prasyarat yang ikut dipelajari sebagai bentuk penyempurnaan belajar struktur data dan algoritma
+
+1. Javascript fundamental
